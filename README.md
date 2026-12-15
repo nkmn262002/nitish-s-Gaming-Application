@@ -1,4 +1,4 @@
-# VIVEK'S GAMING APPLICATION
+# Nitish'S GAMING APPLICATION
 
 ## Description
 
